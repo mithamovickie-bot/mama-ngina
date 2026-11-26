@@ -1,0 +1,40 @@
+/* Mama Ngina Kitchen: menu page styles */
+:root {
+  --green: #2e6b34;
+  --orange: #e07b1a;
+  --cream: #fff7e8;
+  --dark: #2b2118;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dark);
+  background: var(--cream);
+}
+header {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 32px 16px;
+  border-bottom: 6px solid var(--orange);
+}
+header h1 { margin: 0 0 6px; font-size: 2.2rem; }
+header p { margin: 0; }
+main { max-width: 800px; margin: 0 auto; padding: 16px; }
+section { margin-bottom: 28px; }
+h2 { color: var(--green); border-bottom: 2px solid var(--orange); padding-bottom: 4px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 10px 12px; text-align: left; }
+thead th { background: var(--green); color: white; }
+tbody tr:nth-child(even) { background: #f6efe0; }
+tbody tr:hover { background: #ffe3bd; }
+.price { text-align: right; white-space: nowrap; font-weight: bold; }
+footer { background: var(--dark); color: white; text-align: center; padding: 16px; }
+footer p { margin: 4px 0; }
+@media (max-width: 600px) {
+  header h1 { font-size: 1.7rem; }
+  th, td { padding: 8px 6px; font-size: 0.95rem; }
+}
